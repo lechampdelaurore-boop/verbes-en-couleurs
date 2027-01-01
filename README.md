@@ -29,7 +29,7 @@ Apprendre la **conjugaison du CM2**, un peu chaque jour (5 à 10 minutes), sur t
 | 📜 Passé simple | **nouveau** | une voyelle : **a, i, u, in** (*chant·a, f·i·t, v·in·t*) |
 | 🕰️ Plus-que-parfait | **nouveau** | auxiliaire à l'imparfait + participe |
 
-Les verbes : *être*, *avoir* ; 1er groupe (*chanter, parler, jouer…* et *arriver, tomber, rentrer* avec *être*) ; 2e groupe (*finir, choisir, grandir…*) ; *aller, faire, dire, prendre, venir, pouvoir, voir, vouloir* (avec *apprendre, comprendre, revenir, devenir* dans les phrases) ; les verbes en *-cer / -ger* (*lancer, manger…*) et ceux dont le radical change (*nettoyer, appeler, jeter, acheter, lever, préférer…*). Soit 80 cartes « verbe × temps ».
+Les verbes : *être*, *avoir* ; 1er groupe (*chanter, parler, jouer, gagner…* et *arriver, tomber, rentrer* avec *être*) ; 2e groupe (*finir, choisir, grandir…*) ; *aller, faire, dire, prendre, venir, pouvoir, voir, vouloir* (avec *apprendre, comprendre, revenir, devenir* dans les phrases) ; les verbes en *-cer / -ger* (*lancer, manger…*) et ceux dont le radical change (*nettoyer, appeler, jeter, acheter, lever, préférer…*). Soit 80 cartes « verbe × temps ».
 
 Pas de conditionnel ni d'impératif : ils sont au programme de 6e.
 
